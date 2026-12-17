@@ -2,18 +2,30 @@
 .env
 .env.*
 !.env.example
+*.env
+!*.env.example
+*.local
 .vault_key
 *.vault_key
 *.key
 *.pem
 *.der
+*.crt
+*.cer
+*.csr
 *.p12
 *.pfx
 *.jks
 *.keystore
 *.secret
+*.token
+id_rsa*
+id_ed25519*
+.npmrc
+.pypirc
 secrets/
 credentials.json
+credentials*.json
 
 # SQLite Databases & Journal / WAL Sidecars
 *.db
@@ -53,13 +65,18 @@ htmlcov/
 # Node / Frontend / Local Toolchain
 node_modules/
 frontend/node_modules/
+dist/
+dist-ssr/
 frontend/dist/
 *.tsbuildinfo
 .tools/
 
-# IDE & OS
+# IDE, AI Agent & OS
 .vscode/
 .idea/
+.gemini/
+.claude/
+.cursor/
 .DS_Store
 Thumbs.db
 *.swp

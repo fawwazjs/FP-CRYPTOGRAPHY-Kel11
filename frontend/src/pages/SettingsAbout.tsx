@@ -9,7 +9,7 @@ import {
   Languages,
 } from 'lucide-react';
 import type { SystemInfo } from '../types';
-import { api } from '../services/api';
+import { api, IS_STANDALONE_MODE } from '../services/api';
 import { HashViewer } from '../components/layout/HashViewer';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -55,14 +55,25 @@ export const SettingsAbout: React.FC<SettingsAboutProps> = ({ systemInfo, onRefr
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          <a
-            href="http://127.0.0.1:8000/docs"
-            target="_blank"
-            rel="noreferrer"
-            className="fey-btn-ghost px-4 py-2.5 text-xs inline-flex items-center gap-1.5"
-          >
-            {st.swaggerBtn} <ExternalLink className="h-3.5 w-3.5" />
-          </a>
+          {IS_STANDALONE_MODE ? (
+            <a
+              href="https://github.com/fawwazjs/FP-CRYPTOGRAPHY-Kel11"
+              target="_blank"
+              rel="noreferrer"
+              className="fey-btn-ghost px-4 py-2.5 text-xs inline-flex items-center gap-1.5"
+            >
+              GitHub Repository <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          ) : (
+            <a
+              href="http://127.0.0.1:8000/docs"
+              target="_blank"
+              rel="noreferrer"
+              className="fey-btn-ghost px-4 py-2.5 text-xs inline-flex items-center gap-1.5"
+            >
+              {st.swaggerBtn} <ExternalLink className="h-3.5 w-3.5" />
+            </a>
+          )}
           <button
             type="button"
             onClick={handleResetDemo}

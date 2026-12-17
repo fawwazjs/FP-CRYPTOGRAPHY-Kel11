@@ -4,6 +4,7 @@
 
 Final Project mata kuliah **Kriptografi** yang mengimplementasikan simulasi blockchain ringan *full-stack* menggunakan **Elliptic Curve Cryptography (ECC — NIST P-256 / `SECP256R1`)**, **tanda tangan digital ECDSA-SHA256**, **hash chaining SHA-256**, penyimpanan *private key* terenkripsi **AES-256-GCM + PBKDF2**, antarmuka **multibahasa Indonesia / Inggris (`ID | EN`)**, serta **Simulasi Serangan (Attack Playground)** interaktif.
 
+**Demo Web Publik (GitHub Pages):** https://fawwazjs.github.io/FP-CRYPTOGRAPHY-Kel11/ <br>
 **Dokumen Laporan:** [docs/Laporan_Final_Project_Kriptografi_Kel11.pdf](./docs/Laporan_Final_Project_Kriptografi_Kel11.pdf) <br>
 **Link Video Demo FP:** https://youtu.be/pH3L0NbkSsM
 

@@ -4,6 +4,8 @@
 
 An academic Cryptography project implementing a full-stack lightweight blockchain simulation powered by **Elliptic Curve Cryptography (ECC — NIST P-256 / `SECP256R1`)**, **ECDSA-SHA256 digital signatures**, **SHA-256 hash chaining**, **AES-256-GCM + PBKDF2 encrypted private key storage**, and an interactive **Attack Simulation Playground**.
 
+**Live Public Demo (GitHub Pages):** https://fawwazjs.github.io/FP-CRYPTOGRAPHY-Kel11/ (runs 100% in-browser via the standard Web Crypto API)
+
 ---
 
 ## Project Overview

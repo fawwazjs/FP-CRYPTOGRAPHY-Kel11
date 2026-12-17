@@ -1,4 +1,5 @@
 import { getActiveLanguage } from '../i18n/LanguageContext';
+import { localEngine } from './localEngine';
 import type {
   AttackLog,
   AttackSimulationResult,
@@ -16,6 +17,15 @@ import type {
 } from '../types';
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL ?? '';
+
+/**
+ * Use the real browser-native Web Crypto engine when built for static hosting
+ * (e.g., GitHub Pages) or when `VITE_STANDALONE_MODE=true` is explicitly enabled.
+ * During local `npm run dev` (or when `VITE_API_BASE_URL` is set), calls go to FastAPI.
+ */
+export const IS_STANDALONE_MODE: boolean =
+  import.meta.env.VITE_STANDALONE_MODE === 'true' ||
+  (import.meta.env.PROD && !API_BASE);
 
 function withLang(path: string): string {
   const lang = getActiveLanguage();
@@ -50,7 +60,7 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
   return res.json() as Promise<T>;
 }
 
-export const api = {
+const remoteApi = {
   // Dashboard & System
   getDashboard: () => request<DashboardData>('/api/dashboard'),
   getSystemInfo: () => request<SystemInfo>('/api/system/info'),
@@ -197,3 +207,5 @@ export const api = {
   getSecurityStatistics: () => request<SecurityStatistics>('/api/security/statistics'),
   getAttackHistory: () => request<AttackLog[]>('/api/security/attack-history'),
 };
+
+export const api: typeof remoteApi = IS_STANDALONE_MODE ? localEngine : remoteApi;
