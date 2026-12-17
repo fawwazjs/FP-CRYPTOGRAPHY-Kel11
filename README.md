@@ -4,6 +4,9 @@
 
 Final Project mata kuliah **Kriptografi** yang mengimplementasikan simulasi blockchain ringan *full-stack* menggunakan **Elliptic Curve Cryptography (ECC — NIST P-256 / `SECP256R1`)**, **tanda tangan digital ECDSA-SHA256**, **hash chaining SHA-256**, penyimpanan *private key* terenkripsi **AES-256-GCM + PBKDF2**, antarmuka **multibahasa Indonesia / Inggris (`ID | EN`)**, serta **Simulasi Serangan (Attack Playground)** interaktif.
 
+**Dokumen Laporan:** [docs/Laporan_Final_Project_Kriptografi_Kel11.pdf](./docs/Laporan_Final_Project_Kriptografi_Kel11.pdf) <br>
+**Link Video Demo FP:** https://youtu.be/pH3L0NbkSsM
+
 **Kriptografi (B)**<br>
 **Anggota Kelompok:**<br>
 **Kelompok 11**
@@ -12,6 +15,7 @@ Final Project mata kuliah **Kriptografi** yang mengimplementasikan simulasi bloc
 | Ahmad Wildan Fawwaz | 5027241001 |
 | Dimas Satya Andhika | 4027241032 |
 | Daniswara Fausta Novanto | 5027241050 |
+
 
 ---
 
